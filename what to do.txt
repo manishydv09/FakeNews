@@ -1,0 +1,26 @@
+# Create a virtual environment
+python -m venv .venv
+
+# Activate the virtual environment
+# On Windows:
+.venv\Scripts\activate
+# On Linux/Mac:
+source .venv/bin/activate
+
+
+
+# import libraries
+pip install -r requirements.txt
+
+
+
+# Run Python and execute:
+import nltk
+nltk.download('punkt')
+nltk.download('averaged_perceptron_tagger')
+
+
+
+
+# Run
+python app.py
